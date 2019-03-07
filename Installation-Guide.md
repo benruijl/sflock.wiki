@@ -2,7 +2,7 @@
 
 This Guide will show you how to install sflock.
 
-You Can Either to the build from Source way or do the AUR Way (Only Applies to ArchLinux Users)
+You Can Either to the **_build from Source way_** or do **_the AUR Way (Only Applies to ArchLinux Users)_**
 
 ### Manual Way (a.k.a build from Source)
 
