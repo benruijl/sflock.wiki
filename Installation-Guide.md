@@ -2,6 +2,10 @@
 
 This Guide will show you how to install sflock.
 
+You Can Either to the build from Source way or do the AUR Way (Only Applies to ArchLinux Users)
+
+### Manual Way (a.k.a build from Source)
+
 First we need to clone the git repository with:
   
 `git clone https://github.com/benruijil/sflock.git`
@@ -16,6 +20,8 @@ Then type either:
 
 
 NOTE: You Can Edit config.mk to match your local setup
+
+### AUR Way 
 
 Arch Linux users can install sflock from the Arch Linux User Repository
 
