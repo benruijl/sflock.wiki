@@ -8,7 +8,7 @@ You Can Either to the build from Source way or do the AUR Way (Only Applies to A
 
 First we need to clone the git repository with:
   
-`git clone https://github.com/benruijil/sflock.git`
+`git clone https://github.com/benruijl/sflock.git`
 
 Then go into the sflock folder:
   `cd sflock`
