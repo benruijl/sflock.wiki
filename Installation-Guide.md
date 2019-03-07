@@ -11,7 +11,8 @@ First we need to clone the git repository with:
 `git clone https://github.com/benruijl/sflock.git`
 
 Then go into the sflock folder:
-  `cd sflock`
+  
+`cd sflock`
 
 
 Then type either:
