@@ -20,7 +20,7 @@ Then type either:
   `sudo make install clean` or `make install clean` depending if you need root or not
 
 
-NOTE: You Can Edit config.mk to match your local setup
+NOTE: You Can Edit config.mk to match your local setup , **BUT to this before running make**
 
 ### AUR Way 
 
