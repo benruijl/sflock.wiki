@@ -13,3 +13,14 @@ Then go into the sflock folder:
 Then type either:
   
   `sudo make install clean` or `make install clean` depending if you need root or not
+
+
+NOTE: You Can Edit config.mk to match your local setup
+
+Arch Linux users can install sflock from the Arch Linux User Repository
+
+[AUR Link](http://aur.archlinux.org/packages.php?ID=44802)
+
+This Can Be Done with an AUR Help such as yaourt or yay
+
+`[Insert AUR Helper Here, Example: yay] yay sflock`
