@@ -28,6 +28,6 @@ Arch Linux users can install sflock from the Arch Linux User Repository
 
 [AUR Link](http://aur.archlinux.org/packages.php?ID=44802)
 
-This Can Be Done with an AUR Help such as yaourt or yay
+This Can Be Done with an [AUR Helper](https://wiki.archlinux.org/index.php/AUR_helpers) such as yay
 
 _[Insert AUR Helper Here, Example: yay]_  `yay sflock`
